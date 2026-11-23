@@ -4,17 +4,17 @@
     "variante": "base",
     "especificacion": "salario_real_ia(t-6), tasa_real_cft(t-6), absorcion_d12(t-12), tcr_ia(t-9), credito_real_ia(t-18) | AR(2)",
     "signos_ok": true,
-    "n": 77,
-    "r2_ajustado": 0.5674203573370751,
+    "n": 78,
+    "r2_ajustado": 0.5744271533613805,
     "ventana": [
       "2024-10-01",
-      "2026-08-01"
+      "2026-09-01"
     ],
     "mora_inicio": 2.489310113996647,
-    "mora_fin": 12.814578878881402,
-    "cambio_observado_pp": 10.325268764884756,
-    "suma_aportes_canales_pp": 10.877294393508565,
-    "mora_simulada_fin": 12.8145788788814,
+    "mora_fin": 12.204575312716257,
+    "cambio_observado_pp": 9.71526519871961,
+    "suma_aportes_canales_pp": 10.096717165480156,
+    "mora_simulada_fin": 12.204575312716255,
     "referencias": {
       "salario_real_ia": 0.0,
       "tasa_real_cft": 25.511191376733702,
@@ -28,20 +28,20 @@
     "variante": "base",
     "especificacion": "salario_real_ia(t-6), tasa_real_cft(t-6), absorcion_d12(t-12), tcr_ia(t-9), credito_real_ia(t-18) | AR(2)",
     "signos_ok": true,
-    "n": 77,
-    "r2_ajustado": 0.5807736447165615,
+    "n": 78,
+    "r2_ajustado": 0.58754020771779,
     "ventana": [
       "2024-10-01",
-      "2026-08-01"
+      "2026-09-01"
     ],
     "mora_inicio": 2.489310113996647,
-    "mora_fin": 12.814578878881402,
-    "cambio_observado_pp": 10.325268764884756,
-    "suma_aportes_canales_pp": 13.695293893913044,
-    "mora_simulada_fin": 12.8145788788814,
+    "mora_fin": 12.204575312716257,
+    "cambio_observado_pp": 9.71526519871961,
+    "suma_aportes_canales_pp": 12.75100854225938,
+    "mora_simulada_fin": 12.204575312716255,
     "referencias": {
       "salario_real_ia": 0.0,
-      "tasa_real_cft": 25.687496706722243,
+      "tasa_real_cft": 25.68749670672225,
       "absorcion_d12": 0.0,
       "tcr_ia": 0.0,
       "credito_real_ia": 0.0
@@ -52,17 +52,17 @@
     "variante": "base",
     "especificacion": "salario_real_ia(t-6), tasa_real_cft(t-6), absorcion_d12(t-12), tcr_ia(t-9), credito_real_ia(t-18) | AR(2)",
     "signos_ok": true,
-    "n": 77,
-    "r2_ajustado": 0.5735524170903596,
+    "n": 78,
+    "r2_ajustado": 0.5804805609890435,
     "ventana": [
       "2024-10-01",
-      "2026-08-01"
+      "2026-09-01"
     ],
     "mora_inicio": 2.489310113996647,
-    "mora_fin": 12.814578878881402,
-    "cambio_observado_pp": 10.325268764884756,
-    "suma_aportes_canales_pp": 12.34314267227611,
-    "mora_simulada_fin": 12.8145788788814,
+    "mora_fin": 12.204575312716257,
+    "cambio_observado_pp": 9.71526519871961,
+    "suma_aportes_canales_pp": 11.476771571089683,
+    "mora_simulada_fin": 12.204575312716255,
     "referencias": {
       "salario_real_ia": 0.0,
       "tasa_real_cft": 25.596078553629457,
@@ -74,19 +74,19 @@
   "costo_dividido_publico": {
     "deflactor": "publico",
     "variante": "costo_dividido",
-    "especificacion": "salario_real_ia(t-6), tasa_real_fondeo(t-6), spread_personales(t-12), absorcion_d12(t-12), tcr_ia(t-3), credito_real_ia(t-18) | AR(2)",
+    "especificacion": "salario_real_ia(t-3), tasa_real_fondeo(t-6), spread_personales(t-6), absorcion_d12(t-12), tcr_ia(t-12), credito_real_ia(t-12) | AR(2)",
     "signos_ok": true,
-    "n": 77,
-    "r2_ajustado": 0.5837679013202901,
+    "n": 84,
+    "r2_ajustado": 0.5817125302292219,
     "ventana": [
       "2024-10-01",
-      "2026-08-01"
+      "2026-09-01"
     ],
     "mora_inicio": 2.489310113996647,
-    "mora_fin": 12.814578878881402,
-    "cambio_observado_pp": 10.325268764884756,
-    "suma_aportes_canales_pp": 9.369342156854316,
-    "mora_simulada_fin": 12.8145788788814,
+    "mora_fin": 12.204575312716257,
+    "cambio_observado_pp": 9.71526519871961,
+    "suma_aportes_canales_pp": 5.704137600385192,
+    "mora_simulada_fin": 12.204575312716255,
     "referencias": {
       "salario_real_ia": 0.0,
       "absorcion_d12": 0.0,
@@ -99,19 +99,19 @@
   "costo_dividido_seleccionado": {
     "deflactor": "seleccionado",
     "variante": "costo_dividido",
-    "especificacion": "salario_real_ia(t-6), tasa_real_fondeo(t-6), spread_personales(t-12), absorcion_d12(t-12), tcr_ia(t-12), credito_real_ia(t-18) | AR(2)",
+    "especificacion": "salario_real_ia(t-3), tasa_real_fondeo(t-6), spread_personales(t-6), absorcion_d12(t-12), tcr_ia(t-12), credito_real_ia(t-12) | AR(2)",
     "signos_ok": true,
-    "n": 77,
-    "r2_ajustado": 0.5880168681706676,
+    "n": 84,
+    "r2_ajustado": 0.5967567342430422,
     "ventana": [
       "2024-10-01",
-      "2026-08-01"
+      "2026-09-01"
     ],
     "mora_inicio": 2.489310113996647,
-    "mora_fin": 12.814578878881402,
-    "cambio_observado_pp": 10.325268764884756,
-    "suma_aportes_canales_pp": 13.612511497175314,
-    "mora_simulada_fin": 12.8145788788814,
+    "mora_fin": 12.204575312716257,
+    "cambio_observado_pp": 9.71526519871961,
+    "suma_aportes_canales_pp": 7.2638174499637636,
+    "mora_simulada_fin": 12.204575312716255,
     "referencias": {
       "salario_real_ia": 0.0,
       "absorcion_d12": 0.0,
@@ -124,25 +124,25 @@
   "costo_dividido_mix": {
     "deflactor": "mix",
     "variante": "costo_dividido",
-    "especificacion": "salario_real_ia(t-6), tasa_real_fondeo(t-6), spread_personales(t-12), absorcion_d12(t-12), tcr_ia(t-3), credito_real_ia(t-18) | AR(2)",
+    "especificacion": "salario_real_ia(t-3), tasa_real_fondeo(t-6), spread_personales(t-6), absorcion_d12(t-12), tcr_ia(t-12), credito_real_ia(t-12) | AR(2)",
     "signos_ok": true,
-    "n": 77,
-    "r2_ajustado": 0.5856928717378029,
+    "n": 84,
+    "r2_ajustado": 0.5895499183567463,
     "ventana": [
       "2024-10-01",
-      "2026-08-01"
+      "2026-09-01"
     ],
     "mora_inicio": 2.489310113996647,
-    "mora_fin": 12.814578878881402,
-    "cambio_observado_pp": 10.325268764884756,
-    "suma_aportes_canales_pp": 10.010220280694714,
-    "mora_simulada_fin": 12.8145788788814,
+    "mora_fin": 12.204575312716257,
+    "cambio_observado_pp": 9.71526519871961,
+    "suma_aportes_canales_pp": 6.461806599610274,
+    "mora_simulada_fin": 12.204575312716255,
     "referencias": {
       "salario_real_ia": 0.0,
       "absorcion_d12": 0.0,
       "tcr_ia": 0.0,
       "credito_real_ia": 0.0,
-      "tasa_real_fondeo": -6.816909941486328,
+      "tasa_real_fondeo": -6.816909941486329,
       "spread_personales": 18.241445231098144
     }
   },
@@ -151,24 +151,24 @@
     "variante": "costo_oportunidad",
     "especificacion": "salario_real_ia(t-6), tasa_real_estado(t-6), prima_sobre_estado(t-3), absorcion_d12(t-12), tcr_ia(t-9), credito_real_ia(t-18) | AR(2)",
     "signos_ok": true,
-    "n": 77,
-    "r2_ajustado": 0.5780585928676816,
+    "n": 78,
+    "r2_ajustado": 0.5840892835246583,
     "ventana": [
       "2024-10-01",
-      "2026-08-01"
+      "2026-09-01"
     ],
     "mora_inicio": 2.489310113996647,
-    "mora_fin": 12.814578878881402,
-    "cambio_observado_pp": 10.325268764884756,
-    "suma_aportes_canales_pp": 15.25965933083504,
-    "mora_simulada_fin": 12.8145788788814,
+    "mora_fin": 12.204575312716257,
+    "cambio_observado_pp": 9.71526519871961,
+    "suma_aportes_canales_pp": 14.518587884974124,
+    "mora_simulada_fin": 12.204575312716255,
     "referencias": {
       "salario_real_ia": 0.0,
       "absorcion_d12": 0.0,
       "tcr_ia": 0.0,
       "credito_real_ia": 0.0,
-      "tasa_real_estado": -3.306450696440385,
-      "prima_sobre_estado": 22.027248473588195
+      "tasa_real_estado": -3.3064506964403897,
+      "prima_sobre_estado": 22.027248473588205
     }
   },
   "costo_oportunidad_seleccionado": {
@@ -176,24 +176,24 @@
     "variante": "costo_oportunidad",
     "especificacion": "salario_real_ia(t-6), tasa_real_estado(t-6), prima_sobre_estado(t-3), absorcion_d12(t-12), tcr_ia(t-9), credito_real_ia(t-18) | AR(2)",
     "signos_ok": true,
-    "n": 77,
-    "r2_ajustado": 0.591647599347016,
+    "n": 78,
+    "r2_ajustado": 0.5972896749019616,
     "ventana": [
       "2024-10-01",
-      "2026-08-01"
+      "2026-09-01"
     ],
     "mora_inicio": 2.489310113996647,
-    "mora_fin": 12.814578878881402,
-    "cambio_observado_pp": 10.325268764884756,
-    "suma_aportes_canales_pp": 17.48855647771412,
-    "mora_simulada_fin": 12.8145788788814,
+    "mora_fin": 12.204575312716257,
+    "cambio_observado_pp": 9.71526519871961,
+    "suma_aportes_canales_pp": 16.592591148821107,
+    "mora_simulada_fin": 12.204575312716255,
     "referencias": {
       "salario_real_ia": 0.0,
       "absorcion_d12": 0.0,
       "tcr_ia": 0.0,
       "credito_real_ia": 0.0,
-      "tasa_real_estado": -3.1836715118897225,
-      "prima_sobre_estado": 22.027248473588195
+      "tasa_real_estado": -3.1836715118897283,
+      "prima_sobre_estado": 22.027248473588205
     }
   },
   "costo_oportunidad_mix": {
@@ -201,24 +201,24 @@
     "variante": "costo_oportunidad",
     "especificacion": "salario_real_ia(t-6), tasa_real_estado(t-6), prima_sobre_estado(t-3), absorcion_d12(t-12), tcr_ia(t-9), credito_real_ia(t-18) | AR(2)",
     "signos_ok": true,
-    "n": 77,
-    "r2_ajustado": 0.5846428870528768,
+    "n": 78,
+    "r2_ajustado": 0.5905076753996067,
     "ventana": [
       "2024-10-01",
-      "2026-08-01"
+      "2026-09-01"
     ],
     "mora_inicio": 2.489310113996647,
-    "mora_fin": 12.814578878881402,
-    "cambio_observado_pp": 10.325268764884756,
-    "suma_aportes_canales_pp": 16.533817938769438,
-    "mora_simulada_fin": 12.8145788788814,
+    "mora_fin": 12.204575312716257,
+    "cambio_observado_pp": 9.71526519871961,
+    "suma_aportes_canales_pp": 15.709055101043672,
+    "mora_simulada_fin": 12.204575312716255,
     "referencias": {
       "salario_real_ia": 0.0,
       "absorcion_d12": 0.0,
       "tcr_ia": 0.0,
       "credito_real_ia": 0.0,
-      "tasa_real_estado": -3.2477937031137123,
-      "prima_sobre_estado": 22.027248473588195
+      "tasa_real_estado": -3.247793703113719,
+      "prima_sobre_estado": 22.027248473588205
     }
   }
 }

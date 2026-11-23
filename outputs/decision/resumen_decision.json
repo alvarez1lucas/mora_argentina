@@ -1,5 +1,5 @@
 {
-  "tea_estado_pct": 34.290258928320405,
+  "tea_estado_pct": 34.29025892832039,
   "fecha_tea_estado": "2026-08-01",
   "tna_personales_mercado_pct": 62.63904761904762,
   "fecha_tna": "2026-10-01",
@@ -10,182 +10,182 @@
     {
       "linea": "personales",
       "escenario": "base",
-      "pd_12m_pct": 21.014,
-      "pd_ttc_pct": 5.511,
-      "pd_hoy_pct": 17.042,
-      "multiplicador_vs_ttc": 3.813,
-      "delta_logit_vs_ttc": 1.518
+      "pd_12m_pct": 20.109,
+      "pd_ttc_pct": 5.605,
+      "pd_hoy_pct": 16.552,
+      "multiplicador_vs_ttc": 3.588,
+      "delta_logit_vs_ttc": 1.444
     },
     {
       "linea": "personales",
       "escenario": "adverso",
-      "pd_12m_pct": 25.003,
-      "pd_ttc_pct": 5.511,
-      "pd_hoy_pct": 17.042,
-      "multiplicador_vs_ttc": 4.537,
-      "delta_logit_vs_ttc": 1.743
+      "pd_12m_pct": 24.519,
+      "pd_ttc_pct": 5.605,
+      "pd_hoy_pct": 16.552,
+      "multiplicador_vs_ttc": 4.375,
+      "delta_logit_vs_ttc": 1.699
     },
     {
       "linea": "personales",
       "escenario": "favorable",
-      "pd_12m_pct": 18.214,
-      "pd_ttc_pct": 5.511,
-      "pd_hoy_pct": 17.042,
-      "multiplicador_vs_ttc": 3.305,
-      "delta_logit_vs_ttc": 1.34
+      "pd_12m_pct": 16.997,
+      "pd_ttc_pct": 5.605,
+      "pd_hoy_pct": 16.552,
+      "multiplicador_vs_ttc": 3.032,
+      "delta_logit_vs_ttc": 1.238
     },
     {
       "linea": "personales",
       "escenario": "adverso_p95",
-      "pd_12m_pct": 34.355,
-      "pd_ttc_pct": 5.511,
-      "pd_hoy_pct": 17.042,
-      "multiplicador_vs_ttc": 6.234,
-      "delta_logit_vs_ttc": 2.194
+      "pd_12m_pct": 34.447,
+      "pd_ttc_pct": 5.605,
+      "pd_hoy_pct": 16.552,
+      "multiplicador_vs_ttc": 6.146,
+      "delta_logit_vs_ttc": 2.18
     },
     {
       "linea": "personales",
       "escenario": "niif9_ponderado",
-      "pd_12m_pct": 21.67,
-      "pd_ttc_pct": 5.511,
-      "pd_hoy_pct": 17.042,
-      "multiplicador_vs_ttc": 3.932,
-      "delta_logit_vs_ttc": 1.557
+      "pd_12m_pct": 20.817,
+      "pd_ttc_pct": 5.605,
+      "pd_hoy_pct": 16.552,
+      "multiplicador_vs_ttc": 3.714,
+      "delta_logit_vs_ttc": 1.488
     },
     {
       "linea": "tarjetas_de_credito",
       "escenario": "base",
-      "pd_12m_pct": 16.174,
-      "pd_ttc_pct": 3.576,
-      "pd_hoy_pct": 12.216,
-      "multiplicador_vs_ttc": 4.522,
-      "delta_logit_vs_ttc": 1.649
+      "pd_12m_pct": 14.593,
+      "pd_ttc_pct": 3.642,
+      "pd_hoy_pct": 11.238,
+      "multiplicador_vs_ttc": 4.007,
+      "delta_logit_vs_ttc": 1.509
     },
     {
       "linea": "tarjetas_de_credito",
       "escenario": "adverso",
-      "pd_12m_pct": 20.42,
-      "pd_ttc_pct": 3.576,
-      "pd_hoy_pct": 12.216,
-      "multiplicador_vs_ttc": 5.71,
-      "delta_logit_vs_ttc": 1.934
+      "pd_12m_pct": 19.066,
+      "pd_ttc_pct": 3.642,
+      "pd_hoy_pct": 11.238,
+      "multiplicador_vs_ttc": 5.235,
+      "delta_logit_vs_ttc": 1.83
     },
     {
       "linea": "tarjetas_de_credito",
       "escenario": "favorable",
-      "pd_12m_pct": 13.353,
-      "pd_ttc_pct": 3.576,
-      "pd_hoy_pct": 12.216,
-      "multiplicador_vs_ttc": 3.734,
-      "delta_logit_vs_ttc": 1.424
+      "pd_12m_pct": 11.644,
+      "pd_ttc_pct": 3.642,
+      "pd_hoy_pct": 11.238,
+      "multiplicador_vs_ttc": 3.197,
+      "delta_logit_vs_ttc": 1.249
     },
     {
       "linea": "tarjetas_de_credito",
       "escenario": "adverso_p95",
-      "pd_12m_pct": 31.209,
-      "pd_ttc_pct": 3.576,
-      "pd_hoy_pct": 12.216,
-      "multiplicador_vs_ttc": 8.726,
-      "delta_logit_vs_ttc": 2.504
+      "pd_12m_pct": 30.148,
+      "pd_ttc_pct": 3.642,
+      "pd_hoy_pct": 11.238,
+      "multiplicador_vs_ttc": 8.278,
+      "delta_logit_vs_ttc": 2.435
     },
     {
       "linea": "tarjetas_de_credito",
       "escenario": "niif9_ponderado",
-      "pd_12m_pct": 16.854,
-      "pd_ttc_pct": 3.576,
-      "pd_hoy_pct": 12.216,
-      "multiplicador_vs_ttc": 4.713,
-      "delta_logit_vs_ttc": 1.698
+      "pd_12m_pct": 15.289,
+      "pd_ttc_pct": 3.642,
+      "pd_hoy_pct": 11.238,
+      "multiplicador_vs_ttc": 4.198,
+      "delta_logit_vs_ttc": 1.563
     }
   ],
   "tasa_minima_publico_central": [
     {
       "linea": "personales",
       "escenario": "base",
-      "pd_12m_pct": 21.01,
-      "tea_minima_pct": 78.56,
-      "cft_minimo_pct": 100.98,
-      "colchon_pp": 5.59,
+      "pd_12m_pct": 20.11,
+      "tea_minima_pct": 76.82,
+      "cft_minimo_pct": 98.63,
+      "colchon_pp": 7.33,
       "pd_equilibrio_pct": 23.79
     },
     {
       "linea": "personales",
       "escenario": "adverso",
-      "pd_12m_pct": 25.0,
-      "tea_minima_pct": 86.73,
-      "cft_minimo_pct": 112.04,
-      "colchon_pp": -2.57,
+      "pd_12m_pct": 24.52,
+      "tea_minima_pct": 85.69,
+      "cft_minimo_pct": 110.63,
+      "colchon_pp": -1.54,
       "pd_equilibrio_pct": 23.79
     },
     {
       "linea": "personales",
       "escenario": "favorable",
-      "pd_12m_pct": 18.21,
-      "tea_minima_pct": 73.3,
-      "cft_minimo_pct": 93.91,
-      "colchon_pp": 10.85,
+      "pd_12m_pct": 17.0,
+      "tea_minima_pct": 71.13,
+      "cft_minimo_pct": 90.99,
+      "colchon_pp": 13.02,
       "pd_equilibrio_pct": 23.79
     },
     {
       "linea": "personales",
       "escenario": "adverso_p95",
-      "pd_12m_pct": 34.35,
-      "tea_minima_pct": 109.77,
-      "cft_minimo_pct": 143.7,
-      "colchon_pp": -25.62,
+      "pd_12m_pct": 34.45,
+      "tea_minima_pct": 110.03,
+      "cft_minimo_pct": 144.06,
+      "colchon_pp": -25.88,
       "pd_equilibrio_pct": 23.79
     },
     {
       "linea": "personales",
       "escenario": "niif9_ponderado",
-      "pd_12m_pct": 21.67,
-      "tea_minima_pct": 79.85,
-      "cft_minimo_pct": 102.71,
-      "colchon_pp": 4.31,
+      "pd_12m_pct": 20.82,
+      "tea_minima_pct": 78.18,
+      "cft_minimo_pct": 100.46,
+      "colchon_pp": 5.97,
       "pd_equilibrio_pct": 23.79
     },
     {
       "linea": "tarjetas_de_credito",
       "escenario": "base",
-      "pd_12m_pct": 16.17,
-      "tea_minima_pct": 69.69,
-      "cft_minimo_pct": 89.07,
+      "pd_12m_pct": 14.59,
+      "tea_minima_pct": 67.02,
+      "cft_minimo_pct": 85.5,
       "colchon_pp": null,
       "pd_equilibrio_pct": null
     },
     {
       "linea": "tarjetas_de_credito",
       "escenario": "adverso",
-      "pd_12m_pct": 20.42,
-      "tea_minima_pct": 77.41,
-      "cft_minimo_pct": 99.43,
+      "pd_12m_pct": 19.07,
+      "tea_minima_pct": 74.86,
+      "cft_minimo_pct": 96.0,
       "colchon_pp": null,
       "pd_equilibrio_pct": null
     },
     {
       "linea": "tarjetas_de_credito",
       "escenario": "favorable",
-      "pd_12m_pct": 13.35,
-      "tea_minima_pct": 64.98,
-      "cft_minimo_pct": 82.8,
+      "pd_12m_pct": 11.64,
+      "tea_minima_pct": 62.27,
+      "cft_minimo_pct": 79.2,
       "colchon_pp": null,
       "pd_equilibrio_pct": null
     },
     {
       "linea": "tarjetas_de_credito",
       "escenario": "adverso_p95",
-      "pd_12m_pct": 31.21,
-      "tea_minima_pct": 101.32,
-      "cft_minimo_pct": 132.01,
+      "pd_12m_pct": 30.15,
+      "tea_minima_pct": 98.64,
+      "cft_minimo_pct": 128.32,
       "colchon_pp": null,
       "pd_equilibrio_pct": null
     },
     {
       "linea": "tarjetas_de_credito",
       "escenario": "niif9_ponderado",
-      "pd_12m_pct": 16.85,
-      "tea_minima_pct": 70.88,
-      "cft_minimo_pct": 90.66,
+      "pd_12m_pct": 15.29,
+      "tea_minima_pct": 68.18,
+      "cft_minimo_pct": 87.06,
       "colchon_pp": null,
       "pd_equilibrio_pct": null
     }

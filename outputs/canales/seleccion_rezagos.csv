@@ -1,91 +1,91 @@
 spec,bic,n,signos_ok,deflactor,variante
-"salario_real_ia(t-6), tasa_real_cft(t-6), absorcion_d12(t-12), tcr_ia(t-9), credito_real_ia(t-18) | AR(2)",-251.34582125225597,76,True,publico,base
-"salario_real_ia(t-6), tasa_real_cft(t-6), absorcion_d12(t-12), tcr_ia(t-6), credito_real_ia(t-18) | AR(2)",-251.3036496457945,76,True,publico,base
-"salario_real_ia(t-6), tasa_real_cft(t-6), absorcion_d12(t-12), tcr_ia(t-12), credito_real_ia(t-18) | AR(2)",-250.76435308184762,76,True,publico,base
-"salario_real_ia(t-6), tasa_real_cft(t-6), absorcion_d12(t-12), tcr_ia(t-3), credito_real_ia(t-18) | AR(2)",-250.68582303573316,76,True,publico,base
-"salario_real_ia(t-9), tasa_real_cft(t-6), absorcion_d12(t-12), tcr_ia(t-3), credito_real_ia(t-18) | AR(2)",-250.56806831015194,76,True,publico,base
-"salario_real_ia(t-9), tasa_real_cft(t-6), absorcion_d12(t-12), tcr_ia(t-12), credito_real_ia(t-18) | AR(2)",-250.24182426748132,76,True,publico,base
-"salario_real_ia(t-9), tasa_real_cft(t-6), absorcion_d12(t-12), tcr_ia(t-6), credito_real_ia(t-18) | AR(2)",-250.21338388819822,76,True,publico,base
-"salario_real_ia(t-3), tasa_real_cft(t-6), absorcion_d12(t-12), tcr_ia(t-3), credito_real_ia(t-18) | AR(2)",-249.27569354926152,76,True,publico,base
-"salario_real_ia(t-3), tasa_real_cft(t-6), absorcion_d12(t-12), tcr_ia(t-12), credito_real_ia(t-18) | AR(2)",-249.23813407876787,76,True,publico,base
-"salario_real_ia(t-3), tasa_real_cft(t-6), absorcion_d12(t-12), tcr_ia(t-9), credito_real_ia(t-18) | AR(2)",-249.09036813201885,76,True,publico,base
-"salario_real_ia(t-6), tasa_real_cft(t-6), absorcion_d12(t-12), tcr_ia(t-9), credito_real_ia(t-18) | AR(2)",-253.70438553715599,76,True,seleccionado,base
-"salario_real_ia(t-6), tasa_real_cft(t-6), absorcion_d12(t-12), tcr_ia(t-6), credito_real_ia(t-18) | AR(2)",-253.38467243071898,76,True,seleccionado,base
-"salario_real_ia(t-6), tasa_real_cft(t-6), absorcion_d12(t-12), tcr_ia(t-12), credito_real_ia(t-18) | AR(2)",-252.45710336690217,76,True,seleccionado,base
-"salario_real_ia(t-6), tasa_real_cft(t-6), absorcion_d12(t-12), tcr_ia(t-3), credito_real_ia(t-18) | AR(2)",-251.44766105174938,76,True,seleccionado,base
-"salario_real_ia(t-9), tasa_real_cft(t-6), absorcion_d12(t-12), tcr_ia(t-12), credito_real_ia(t-18) | AR(2)",-251.26604899138442,76,True,seleccionado,base
-"salario_real_ia(t-9), tasa_real_cft(t-6), absorcion_d12(t-12), tcr_ia(t-6), credito_real_ia(t-18) | AR(2)",-250.98313458374923,76,True,seleccionado,base
-"salario_real_ia(t-9), tasa_real_cft(t-6), absorcion_d12(t-12), tcr_ia(t-3), credito_real_ia(t-18) | AR(2)",-250.8997137664211,76,True,seleccionado,base
-"salario_real_ia(t-3), tasa_real_cft(t-6), absorcion_d12(t-12), tcr_ia(t-6), credito_real_ia(t-18) | AR(2)",-249.84858779085005,76,True,seleccionado,base
-"salario_real_ia(t-3), tasa_real_cft(t-6), absorcion_d12(t-12), tcr_ia(t-9), credito_real_ia(t-18) | AR(2)",-249.63130918284992,76,True,seleccionado,base
-"salario_real_ia(t-3), tasa_real_cft(t-6), absorcion_d12(t-12), tcr_ia(t-3), credito_real_ia(t-18) | AR(2)",-249.54204872794173,76,True,seleccionado,base
-"salario_real_ia(t-6), tasa_real_cft(t-6), absorcion_d12(t-12), tcr_ia(t-9), credito_real_ia(t-18) | AR(2)",-252.42254976885806,76,True,mix,base
-"salario_real_ia(t-6), tasa_real_cft(t-6), absorcion_d12(t-12), tcr_ia(t-6), credito_real_ia(t-18) | AR(2)",-252.2932935959875,76,True,mix,base
-"salario_real_ia(t-6), tasa_real_cft(t-6), absorcion_d12(t-12), tcr_ia(t-12), credito_real_ia(t-18) | AR(2)",-251.52312068980189,76,True,mix,base
-"salario_real_ia(t-6), tasa_real_cft(t-6), absorcion_d12(t-12), tcr_ia(t-3), credito_real_ia(t-18) | AR(2)",-251.04129169436396,76,True,mix,base
-"salario_real_ia(t-9), tasa_real_cft(t-6), absorcion_d12(t-12), tcr_ia(t-3), credito_real_ia(t-18) | AR(2)",-250.72156390438693,76,True,mix,base
-"salario_real_ia(t-9), tasa_real_cft(t-6), absorcion_d12(t-12), tcr_ia(t-12), credito_real_ia(t-18) | AR(2)",-250.693552359838,76,True,mix,base
-"salario_real_ia(t-9), tasa_real_cft(t-6), absorcion_d12(t-12), tcr_ia(t-6), credito_real_ia(t-18) | AR(2)",-250.57699717809226,76,True,mix,base
-"salario_real_ia(t-3), tasa_real_cft(t-6), absorcion_d12(t-12), tcr_ia(t-6), credito_real_ia(t-18) | AR(2)",-249.36207371680746,76,True,mix,base
-"salario_real_ia(t-3), tasa_real_cft(t-6), absorcion_d12(t-12), tcr_ia(t-12), credito_real_ia(t-18) | AR(2)",-249.31972565986803,76,True,mix,base
-"salario_real_ia(t-3), tasa_real_cft(t-6), absorcion_d12(t-12), tcr_ia(t-9), credito_real_ia(t-18) | AR(2)",-249.28949327672194,76,True,mix,base
-"salario_real_ia(t-6), tasa_real_fondeo(t-6), spread_personales(t-12), absorcion_d12(t-12), tcr_ia(t-3), credito_real_ia(t-18) | AR(2)",-251.03634900628182,76,True,publico,costo_dividido
-"salario_real_ia(t-6), tasa_real_fondeo(t-6), spread_personales(t-12), absorcion_d12(t-12), tcr_ia(t-12), credito_real_ia(t-18) | AR(2)",-249.97880203269162,76,True,publico,costo_dividido
-"salario_real_ia(t-6), tasa_real_fondeo(t-6), spread_personales(t-12), absorcion_d12(t-12), tcr_ia(t-9), credito_real_ia(t-18) | AR(2)",-249.92845278214563,76,True,publico,costo_dividido
-"salario_real_ia(t-3), tasa_real_fondeo(t-6), spread_personales(t-12), absorcion_d12(t-12), tcr_ia(t-9), credito_real_ia(t-18) | AR(2)",-249.0004936539535,76,True,publico,costo_dividido
-"salario_real_ia(t-3), tasa_real_fondeo(t-6), spread_personales(t-12), absorcion_d12(t-12), tcr_ia(t-12), credito_real_ia(t-18) | AR(2)",-248.75761499408006,76,True,publico,costo_dividido
-"salario_real_ia(t-6), tasa_real_fondeo(t-6), spread_personales(t-9), absorcion_d12(t-12), tcr_ia(t-12), credito_real_ia(t-18) | AR(2)",-248.7116459605637,76,True,publico,costo_dividido
-"salario_real_ia(t-6), tasa_real_fondeo(t-6), spread_personales(t-9), absorcion_d12(t-12), tcr_ia(t-9), credito_real_ia(t-18) | AR(2)",-248.6383991179459,76,True,publico,costo_dividido
-"salario_real_ia(t-6), tasa_real_fondeo(t-6), spread_personales(t-9), absorcion_d12(t-12), tcr_ia(t-3), credito_real_ia(t-18) | AR(2)",-248.51330440502542,76,True,publico,costo_dividido
-"salario_real_ia(t-3), tasa_real_fondeo(t-6), spread_personales(t-12), absorcion_d12(t-12), tcr_ia(t-6), credito_real_ia(t-18) | AR(2)",-248.4648046261851,76,True,publico,costo_dividido
-"salario_real_ia(t-6), tasa_real_fondeo(t-6), spread_personales(t-9), absorcion_d12(t-12), tcr_ia(t-6), credito_real_ia(t-18) | AR(2)",-248.42156523543392,76,True,publico,costo_dividido
-"salario_real_ia(t-6), tasa_real_fondeo(t-6), spread_personales(t-12), absorcion_d12(t-12), tcr_ia(t-12), credito_real_ia(t-18) | AR(2)",-251.78020828460328,76,True,seleccionado,costo_dividido
-"salario_real_ia(t-6), tasa_real_fondeo(t-6), spread_personales(t-12), absorcion_d12(t-12), tcr_ia(t-3), credito_real_ia(t-18) | AR(2)",-251.707033216109,76,True,seleccionado,costo_dividido
-"salario_real_ia(t-6), tasa_real_fondeo(t-6), spread_personales(t-12), absorcion_d12(t-12), tcr_ia(t-9), credito_real_ia(t-18) | AR(2)",-251.60544793375865,76,True,seleccionado,costo_dividido
-"salario_real_ia(t-9), tasa_real_fondeo(t-6), spread_personales(t-12), absorcion_d12(t-12), tcr_ia(t-12), credito_real_ia(t-18) | AR(2)",-251.54536212551497,76,True,seleccionado,costo_dividido
-"salario_real_ia(t-6), tasa_real_fondeo(t-6), spread_personales(t-9), absorcion_d12(t-12), tcr_ia(t-12), credito_real_ia(t-18) | AR(2)",-250.50441725001346,76,True,seleccionado,costo_dividido
-"salario_real_ia(t-6), tasa_real_fondeo(t-6), spread_personales(t-9), absorcion_d12(t-12), tcr_ia(t-9), credito_real_ia(t-18) | AR(2)",-250.4868155615811,76,True,seleccionado,costo_dividido
-"salario_real_ia(t-6), tasa_real_fondeo(t-6), spread_personales(t-9), absorcion_d12(t-12), tcr_ia(t-6), credito_real_ia(t-18) | AR(2)",-250.15137081958252,76,True,seleccionado,costo_dividido
-"salario_real_ia(t-3), tasa_real_fondeo(t-6), spread_personales(t-12), absorcion_d12(t-12), tcr_ia(t-6), credito_real_ia(t-18) | AR(2)",-249.87737113314026,76,True,seleccionado,costo_dividido
-"salario_real_ia(t-3), tasa_real_fondeo(t-6), spread_personales(t-12), absorcion_d12(t-12), tcr_ia(t-9), credito_real_ia(t-18) | AR(2)",-249.66205055754628,76,True,seleccionado,costo_dividido
-"salario_real_ia(t-3), tasa_real_fondeo(t-6), spread_personales(t-12), absorcion_d12(t-12), tcr_ia(t-3), credito_real_ia(t-18) | AR(2)",-249.61968879931382,76,True,seleccionado,costo_dividido
-"salario_real_ia(t-6), tasa_real_fondeo(t-6), spread_personales(t-12), absorcion_d12(t-12), tcr_ia(t-3), credito_real_ia(t-18) | AR(2)",-251.35539625562805,76,True,mix,costo_dividido
-"salario_real_ia(t-6), tasa_real_fondeo(t-6), spread_personales(t-12), absorcion_d12(t-12), tcr_ia(t-12), credito_real_ia(t-18) | AR(2)",-250.8106578857248,76,True,mix,costo_dividido
-"salario_real_ia(t-6), tasa_real_fondeo(t-6), spread_personales(t-12), absorcion_d12(t-12), tcr_ia(t-9), credito_real_ia(t-18) | AR(2)",-250.68259153442065,76,True,mix,costo_dividido
-"salario_real_ia(t-6), tasa_real_fondeo(t-6), spread_personales(t-9), absorcion_d12(t-12), tcr_ia(t-12), credito_real_ia(t-18) | AR(2)",-249.55104881917256,76,True,mix,costo_dividido
-"salario_real_ia(t-6), tasa_real_fondeo(t-6), spread_personales(t-9), absorcion_d12(t-12), tcr_ia(t-9), credito_real_ia(t-18) | AR(2)",-249.4934323028202,76,True,mix,costo_dividido
-"salario_real_ia(t-3), tasa_real_fondeo(t-6), spread_personales(t-12), absorcion_d12(t-12), tcr_ia(t-3), credito_real_ia(t-18) | AR(2)",-249.3810415266864,76,True,mix,costo_dividido
-"salario_real_ia(t-3), tasa_real_fondeo(t-6), spread_personales(t-12), absorcion_d12(t-12), tcr_ia(t-9), credito_real_ia(t-18) | AR(2)",-249.29735550528036,76,True,mix,costo_dividido
-"salario_real_ia(t-6), tasa_real_fondeo(t-6), spread_personales(t-9), absorcion_d12(t-12), tcr_ia(t-6), credito_real_ia(t-18) | AR(2)",-249.22087350874935,76,True,mix,costo_dividido
-"salario_real_ia(t-3), tasa_real_fondeo(t-6), spread_personales(t-12), absorcion_d12(t-12), tcr_ia(t-12), credito_real_ia(t-18) | AR(2)",-249.13096675831238,76,True,mix,costo_dividido
-"salario_real_ia(t-3), tasa_real_fondeo(t-6), spread_personales(t-12), absorcion_d12(t-12), tcr_ia(t-6), credito_real_ia(t-18) | AR(2)",-249.068567572286,76,True,mix,costo_dividido
-"salario_real_ia(t-6), tasa_real_estado(t-6), prima_sobre_estado(t-3), absorcion_d12(t-12), tcr_ia(t-9), credito_real_ia(t-18) | AR(2)",-250.00287401593116,76,True,publico,costo_oportunidad
-"salario_real_ia(t-6), tasa_real_estado(t-6), prima_sobre_estado(t-6), absorcion_d12(t-12), tcr_ia(t-9), credito_real_ia(t-18) | AR(2)",-248.98052193382566,76,True,publico,costo_oportunidad
-"salario_real_ia(t-6), tasa_real_estado(t-6), prima_sobre_estado(t-3), absorcion_d12(t-12), tcr_ia(t-6), credito_real_ia(t-18) | AR(2)",-248.67746882362516,76,True,publico,costo_oportunidad
-"salario_real_ia(t-6), tasa_real_estado(t-6), prima_sobre_estado(t-3), absorcion_d12(t-12), tcr_ia(t-12), credito_real_ia(t-18) | AR(2)",-248.52317043853915,76,True,publico,costo_oportunidad
-"salario_real_ia(t-6), tasa_real_estado(t-9), prima_sobre_estado(t-3), absorcion_d12(t-12), tcr_ia(t-6), credito_real_ia(t-18) | AR(2)",-248.4836506810145,76,True,publico,costo_oportunidad
-"salario_real_ia(t-6), tasa_real_estado(t-6), prima_sobre_estado(t-3), absorcion_d12(t-12), tcr_ia(t-3), credito_real_ia(t-18) | AR(2)",-248.3668022839597,76,True,publico,costo_oportunidad
-"salario_real_ia(t-6), tasa_real_estado(t-9), prima_sobre_estado(t-3), absorcion_d12(t-12), tcr_ia(t-9), credito_real_ia(t-18) | AR(2)",-248.22956643649044,76,True,publico,costo_oportunidad
-"salario_real_ia(t-6), tasa_real_estado(t-12), prima_sobre_estado(t-3), absorcion_d12(t-12), tcr_ia(t-6), credito_real_ia(t-18) | AR(2)",-248.21967754526347,76,True,publico,costo_oportunidad
-"salario_real_ia(t-6), tasa_real_estado(t-12), prima_sobre_estado(t-3), absorcion_d12(t-12), tcr_ia(t-9), credito_real_ia(t-18) | AR(2)",-247.9267495892927,76,True,publico,costo_oportunidad
-"salario_real_ia(t-6), tasa_real_estado(t-9), prima_sobre_estado(t-3), absorcion_d12(t-12), tcr_ia(t-12), credito_real_ia(t-18) | AR(2)",-247.91454791805833,76,True,publico,costo_oportunidad
-"salario_real_ia(t-6), tasa_real_estado(t-6), prima_sobre_estado(t-3), absorcion_d12(t-12), tcr_ia(t-9), credito_real_ia(t-18) | AR(2)",-252.45448937796547,76,True,seleccionado,costo_oportunidad
-"salario_real_ia(t-6), tasa_real_estado(t-6), prima_sobre_estado(t-6), absorcion_d12(t-12), tcr_ia(t-9), credito_real_ia(t-18) | AR(2)",-251.32363809751936,76,True,seleccionado,costo_oportunidad
-"salario_real_ia(t-6), tasa_real_estado(t-6), prima_sobre_estado(t-3), absorcion_d12(t-12), tcr_ia(t-12), credito_real_ia(t-12) | AR(2)",-250.80155089185845,76,True,seleccionado,costo_oportunidad
-"salario_real_ia(t-6), tasa_real_estado(t-9), prima_sobre_estado(t-3), absorcion_d12(t-12), tcr_ia(t-6), credito_real_ia(t-18) | AR(2)",-250.68624647887847,76,True,seleccionado,costo_oportunidad
-"salario_real_ia(t-6), tasa_real_estado(t-12), prima_sobre_estado(t-3), absorcion_d12(t-12), tcr_ia(t-6), credito_real_ia(t-18) | AR(2)",-250.46946493627476,76,True,seleccionado,costo_oportunidad
-"salario_real_ia(t-6), tasa_real_estado(t-9), prima_sobre_estado(t-3), absorcion_d12(t-12), tcr_ia(t-9), credito_real_ia(t-18) | AR(2)",-250.451088110502,76,True,seleccionado,costo_oportunidad
-"salario_real_ia(t-6), tasa_real_estado(t-6), prima_sobre_estado(t-3), absorcion_d12(t-12), tcr_ia(t-6), credito_real_ia(t-18) | AR(2)",-250.32583384063284,76,True,seleccionado,costo_oportunidad
-"salario_real_ia(t-6), tasa_real_estado(t-12), prima_sobre_estado(t-3), absorcion_d12(t-12), tcr_ia(t-9), credito_real_ia(t-18) | AR(2)",-250.30723608496314,76,True,seleccionado,costo_oportunidad
-"salario_real_ia(t-6), tasa_real_estado(t-6), prima_sobre_estado(t-3), absorcion_d12(t-12), tcr_ia(t-12), credito_real_ia(t-18) | AR(2)",-250.03193203389364,76,True,seleccionado,costo_oportunidad
-"salario_real_ia(t-6), tasa_real_estado(t-9), prima_sobre_estado(t-3), absorcion_d12(t-12), tcr_ia(t-12), credito_real_ia(t-18) | AR(2)",-249.67533351569713,76,True,seleccionado,costo_oportunidad
-"salario_real_ia(t-6), tasa_real_estado(t-6), prima_sobre_estado(t-3), absorcion_d12(t-12), tcr_ia(t-9), credito_real_ia(t-18) | AR(2)",-251.18387194235547,76,True,mix,costo_oportunidad
-"salario_real_ia(t-6), tasa_real_estado(t-6), prima_sobre_estado(t-6), absorcion_d12(t-12), tcr_ia(t-9), credito_real_ia(t-18) | AR(2)",-250.07834005587367,76,True,mix,costo_oportunidad
-"salario_real_ia(t-6), tasa_real_estado(t-9), prima_sobre_estado(t-3), absorcion_d12(t-12), tcr_ia(t-6), credito_real_ia(t-18) | AR(2)",-249.57843266644826,76,True,mix,costo_oportunidad
-"salario_real_ia(t-6), tasa_real_estado(t-6), prima_sobre_estado(t-3), absorcion_d12(t-12), tcr_ia(t-6), credito_real_ia(t-18) | AR(2)",-249.4753733481608,76,True,mix,costo_oportunidad
-"salario_real_ia(t-6), tasa_real_estado(t-12), prima_sobre_estado(t-3), absorcion_d12(t-12), tcr_ia(t-6), credito_real_ia(t-18) | AR(2)",-249.3679443244159,76,True,mix,costo_oportunidad
-"salario_real_ia(t-6), tasa_real_estado(t-9), prima_sobre_estado(t-3), absorcion_d12(t-12), tcr_ia(t-9), credito_real_ia(t-18) | AR(2)",-249.29090295555804,76,True,mix,costo_oportunidad
-"salario_real_ia(t-6), tasa_real_estado(t-6), prima_sobre_estado(t-3), absorcion_d12(t-12), tcr_ia(t-12), credito_real_ia(t-18) | AR(2)",-249.23655098179572,76,True,mix,costo_oportunidad
-"salario_real_ia(t-6), tasa_real_estado(t-12), prima_sobre_estado(t-3), absorcion_d12(t-12), tcr_ia(t-9), credito_real_ia(t-18) | AR(2)",-249.0764677075941,76,True,mix,costo_oportunidad
-"salario_real_ia(t-6), tasa_real_estado(t-6), prima_sobre_estado(t-3), absorcion_d12(t-12), tcr_ia(t-3), credito_real_ia(t-18) | AR(2)",-248.8016102425108,76,True,mix,costo_oportunidad
-"salario_real_ia(t-6), tasa_real_estado(t-9), prima_sobre_estado(t-3), absorcion_d12(t-12), tcr_ia(t-12), credito_real_ia(t-18) | AR(2)",-248.75405651497223,76,True,mix,costo_oportunidad
+"salario_real_ia(t-6), tasa_real_cft(t-6), absorcion_d12(t-12), tcr_ia(t-9), credito_real_ia(t-18) | AR(2)",-255.62470628934747,77,True,publico,base
+"salario_real_ia(t-6), tasa_real_cft(t-6), absorcion_d12(t-12), tcr_ia(t-6), credito_real_ia(t-18) | AR(2)",-255.42772868697463,77,True,publico,base
+"salario_real_ia(t-6), tasa_real_cft(t-6), absorcion_d12(t-12), tcr_ia(t-12), credito_real_ia(t-18) | AR(2)",-255.1597121815041,77,True,publico,base
+"salario_real_ia(t-6), tasa_real_cft(t-6), absorcion_d12(t-12), tcr_ia(t-3), credito_real_ia(t-18) | AR(2)",-255.10296787838544,77,True,publico,base
+"salario_real_ia(t-9), tasa_real_cft(t-6), absorcion_d12(t-12), tcr_ia(t-3), credito_real_ia(t-18) | AR(2)",-254.91069394490538,77,True,publico,base
+"salario_real_ia(t-9), tasa_real_cft(t-6), absorcion_d12(t-12), tcr_ia(t-12), credito_real_ia(t-18) | AR(2)",-254.43385965569306,77,True,publico,base
+"salario_real_ia(t-9), tasa_real_cft(t-6), absorcion_d12(t-12), tcr_ia(t-6), credito_real_ia(t-18) | AR(2)",-254.36338807548182,77,True,publico,base
+"salario_real_ia(t-3), tasa_real_cft(t-6), absorcion_d12(t-12), tcr_ia(t-3), credito_real_ia(t-18) | AR(2)",-253.57086189255742,77,True,publico,base
+"salario_real_ia(t-3), tasa_real_cft(t-6), absorcion_d12(t-12), tcr_ia(t-12), credito_real_ia(t-18) | AR(2)",-253.4413416555141,77,True,publico,base
+"salario_real_ia(t-3), tasa_real_cft(t-6), absorcion_d12(t-12), tcr_ia(t-6), credito_real_ia(t-18) | AR(2)",-253.31630389599277,77,True,publico,base
+"salario_real_ia(t-6), tasa_real_cft(t-6), absorcion_d12(t-12), tcr_ia(t-9), credito_real_ia(t-18) | AR(2)",-257.99757165029405,77,True,seleccionado,base
+"salario_real_ia(t-6), tasa_real_cft(t-6), absorcion_d12(t-12), tcr_ia(t-6), credito_real_ia(t-18) | AR(2)",-257.4169599954081,77,True,seleccionado,base
+"salario_real_ia(t-6), tasa_real_cft(t-6), absorcion_d12(t-12), tcr_ia(t-12), credito_real_ia(t-18) | AR(2)",-256.97619291145384,77,True,seleccionado,base
+"salario_real_ia(t-6), tasa_real_cft(t-6), absorcion_d12(t-12), tcr_ia(t-3), credito_real_ia(t-18) | AR(2)",-255.89023653678314,77,True,seleccionado,base
+"salario_real_ia(t-9), tasa_real_cft(t-6), absorcion_d12(t-12), tcr_ia(t-12), credito_real_ia(t-18) | AR(2)",-255.5298088958062,77,True,seleccionado,base
+"salario_real_ia(t-9), tasa_real_cft(t-6), absorcion_d12(t-12), tcr_ia(t-3), credito_real_ia(t-18) | AR(2)",-255.24565041541697,77,True,seleccionado,base
+"salario_real_ia(t-9), tasa_real_cft(t-6), absorcion_d12(t-12), tcr_ia(t-6), credito_real_ia(t-18) | AR(2)",-255.09395748812594,77,True,seleccionado,base
+"salario_real_ia(t-3), tasa_real_cft(t-6), absorcion_d12(t-12), tcr_ia(t-6), credito_real_ia(t-18) | AR(2)",-253.98257254782797,77,True,seleccionado,base
+"salario_real_ia(t-3), tasa_real_cft(t-6), absorcion_d12(t-12), tcr_ia(t-9), credito_real_ia(t-18) | AR(2)",-253.88391475603336,77,True,seleccionado,base
+"salario_real_ia(t-3), tasa_real_cft(t-6), absorcion_d12(t-12), tcr_ia(t-3), credito_real_ia(t-18) | AR(2)",-253.80963333740507,77,True,seleccionado,base
+"salario_real_ia(t-6), tasa_real_cft(t-6), absorcion_d12(t-12), tcr_ia(t-9), credito_real_ia(t-18) | AR(2)",-256.71334573190825,77,True,mix,base
+"salario_real_ia(t-6), tasa_real_cft(t-6), absorcion_d12(t-12), tcr_ia(t-6), credito_real_ia(t-18) | AR(2)",-256.37233926056183,77,True,mix,base
+"salario_real_ia(t-6), tasa_real_cft(t-6), absorcion_d12(t-12), tcr_ia(t-12), credito_real_ia(t-18) | AR(2)",-255.9828262690199,77,True,mix,base
+"salario_real_ia(t-6), tasa_real_cft(t-6), absorcion_d12(t-12), tcr_ia(t-3), credito_real_ia(t-18) | AR(2)",-255.47217176819711,77,True,mix,base
+"salario_real_ia(t-9), tasa_real_cft(t-6), absorcion_d12(t-12), tcr_ia(t-3), credito_real_ia(t-18) | AR(2)",-255.06628778568015,77,True,mix,base
+"salario_real_ia(t-9), tasa_real_cft(t-6), absorcion_d12(t-12), tcr_ia(t-12), credito_real_ia(t-18) | AR(2)",-254.92071646955807,77,True,mix,base
+"salario_real_ia(t-9), tasa_real_cft(t-6), absorcion_d12(t-12), tcr_ia(t-6), credito_real_ia(t-18) | AR(2)",-254.7077178576799,77,True,mix,base
+"salario_real_ia(t-3), tasa_real_cft(t-6), absorcion_d12(t-12), tcr_ia(t-12), credito_real_ia(t-18) | AR(2)",-253.5710064845401,77,True,mix,base
+"salario_real_ia(t-3), tasa_real_cft(t-6), absorcion_d12(t-12), tcr_ia(t-3), credito_real_ia(t-18) | AR(2)",-253.55569232034023,77,True,mix,base
+"salario_real_ia(t-3), tasa_real_cft(t-6), absorcion_d12(t-12), tcr_ia(t-6), credito_real_ia(t-18) | AR(2)",-253.55002476033653,77,True,mix,base
+"salario_real_ia(t-3), tasa_real_fondeo(t-6), spread_personales(t-6), absorcion_d12(t-12), tcr_ia(t-12), credito_real_ia(t-12) | AR(2)",-256.0174556257282,77,True,publico,costo_dividido
+"salario_real_ia(t-6), tasa_real_fondeo(t-6), spread_personales(t-12), absorcion_d12(t-12), tcr_ia(t-3), credito_real_ia(t-18) | AR(2)",-255.55070914714028,77,True,publico,costo_dividido
+"salario_real_ia(t-6), tasa_real_fondeo(t-6), spread_personales(t-12), absorcion_d12(t-12), tcr_ia(t-12), credito_real_ia(t-18) | AR(2)",-254.45994933235792,77,True,publico,costo_dividido
+"salario_real_ia(t-6), tasa_real_fondeo(t-6), spread_personales(t-12), absorcion_d12(t-12), tcr_ia(t-9), credito_real_ia(t-18) | AR(2)",-254.374327647588,77,True,publico,costo_dividido
+"salario_real_ia(t-3), tasa_real_fondeo(t-6), spread_personales(t-12), absorcion_d12(t-12), tcr_ia(t-9), credito_real_ia(t-18) | AR(2)",-253.30009996743112,77,True,publico,costo_dividido
+"salario_real_ia(t-3), tasa_real_fondeo(t-6), spread_personales(t-12), absorcion_d12(t-12), tcr_ia(t-12), credito_real_ia(t-18) | AR(2)",-252.96818145454782,77,True,publico,costo_dividido
+"salario_real_ia(t-6), tasa_real_fondeo(t-6), spread_personales(t-9), absorcion_d12(t-12), tcr_ia(t-12), credito_real_ia(t-18) | AR(2)",-252.87878136910857,77,True,publico,costo_dividido
+"salario_real_ia(t-6), tasa_real_fondeo(t-6), spread_personales(t-9), absorcion_d12(t-12), tcr_ia(t-9), credito_real_ia(t-18) | AR(2)",-252.73156832706806,77,True,publico,costo_dividido
+"salario_real_ia(t-3), tasa_real_fondeo(t-6), spread_personales(t-12), absorcion_d12(t-12), tcr_ia(t-6), credito_real_ia(t-18) | AR(2)",-252.72669612353363,77,True,publico,costo_dividido
+"salario_real_ia(t-6), tasa_real_fondeo(t-6), spread_personales(t-9), absorcion_d12(t-12), tcr_ia(t-3), credito_real_ia(t-18) | AR(2)",-252.573974336872,77,True,publico,costo_dividido
+"salario_real_ia(t-3), tasa_real_fondeo(t-6), spread_personales(t-6), absorcion_d12(t-12), tcr_ia(t-12), credito_real_ia(t-12) | AR(2)",-258.58736871585586,77,True,seleccionado,costo_dividido
+"salario_real_ia(t-6), tasa_real_fondeo(t-6), spread_personales(t-9), absorcion_d12(t-12), tcr_ia(t-12), credito_real_ia(t-12) | AR(2)",-257.226972172901,77,True,seleccionado,costo_dividido
+"salario_real_ia(t-6), tasa_real_fondeo(t-6), spread_personales(t-12), absorcion_d12(t-12), tcr_ia(t-12), credito_real_ia(t-18) | AR(2)",-256.3952501920595,77,True,seleccionado,costo_dividido
+"salario_real_ia(t-6), tasa_real_fondeo(t-6), spread_personales(t-12), absorcion_d12(t-12), tcr_ia(t-3), credito_real_ia(t-18) | AR(2)",-256.25247170780256,77,True,seleccionado,costo_dividido
+"salario_real_ia(t-6), tasa_real_fondeo(t-6), spread_personales(t-12), absorcion_d12(t-12), tcr_ia(t-9), credito_real_ia(t-18) | AR(2)",-256.13132989177416,77,True,seleccionado,costo_dividido
+"salario_real_ia(t-3), tasa_real_fondeo(t-6), spread_personales(t-6), absorcion_d12(t-12), tcr_ia(t-12), credito_real_ia(t-15) | AR(2)",-256.064539468637,77,True,seleccionado,costo_dividido
+"salario_real_ia(t-6), tasa_real_fondeo(t-6), spread_personales(t-9), absorcion_d12(t-12), tcr_ia(t-12), credito_real_ia(t-18) | AR(2)",-254.83588514318066,77,True,seleccionado,costo_dividido
+"salario_real_ia(t-6), tasa_real_fondeo(t-6), spread_personales(t-9), absorcion_d12(t-12), tcr_ia(t-9), credito_real_ia(t-18) | AR(2)",-254.69288775762092,77,True,seleccionado,costo_dividido
+"salario_real_ia(t-6), tasa_real_fondeo(t-6), spread_personales(t-9), absorcion_d12(t-12), tcr_ia(t-6), credito_real_ia(t-18) | AR(2)",-254.21972698082553,77,True,seleccionado,costo_dividido
+"salario_real_ia(t-3), tasa_real_fondeo(t-6), spread_personales(t-12), absorcion_d12(t-12), tcr_ia(t-6), credito_real_ia(t-18) | AR(2)",-254.03699226212368,77,True,seleccionado,costo_dividido
+"salario_real_ia(t-3), tasa_real_fondeo(t-6), spread_personales(t-6), absorcion_d12(t-12), tcr_ia(t-12), credito_real_ia(t-12) | AR(2)",-257.2712998579832,77,True,mix,costo_dividido
+"salario_real_ia(t-6), tasa_real_fondeo(t-6), spread_personales(t-12), absorcion_d12(t-12), tcr_ia(t-3), credito_real_ia(t-18) | AR(2)",-255.88735893837074,77,True,mix,costo_dividido
+"salario_real_ia(t-6), tasa_real_fondeo(t-6), spread_personales(t-12), absorcion_d12(t-12), tcr_ia(t-12), credito_real_ia(t-18) | AR(2)",-255.36418909393498,77,True,mix,costo_dividido
+"salario_real_ia(t-6), tasa_real_fondeo(t-6), spread_personales(t-12), absorcion_d12(t-12), tcr_ia(t-9), credito_real_ia(t-18) | AR(2)",-255.1729469825875,77,True,mix,costo_dividido
+"salario_real_ia(t-6), tasa_real_fondeo(t-6), spread_personales(t-9), absorcion_d12(t-12), tcr_ia(t-12), credito_real_ia(t-18) | AR(2)",-253.80359462298892,77,True,mix,costo_dividido
+"salario_real_ia(t-3), tasa_real_fondeo(t-6), spread_personales(t-12), absorcion_d12(t-12), tcr_ia(t-3), credito_real_ia(t-18) | AR(2)",-253.68700080202743,77,True,mix,costo_dividido
+"salario_real_ia(t-6), tasa_real_fondeo(t-6), spread_personales(t-9), absorcion_d12(t-12), tcr_ia(t-9), credito_real_ia(t-18) | AR(2)",-253.646613567323,77,True,mix,costo_dividido
+"salario_real_ia(t-3), tasa_real_fondeo(t-6), spread_personales(t-12), absorcion_d12(t-12), tcr_ia(t-9), credito_real_ia(t-18) | AR(2)",-253.61937603731954,77,True,mix,costo_dividido
+"salario_real_ia(t-3), tasa_real_fondeo(t-6), spread_personales(t-12), absorcion_d12(t-12), tcr_ia(t-12), credito_real_ia(t-18) | AR(2)",-253.3864405450556,77,True,mix,costo_dividido
+"salario_real_ia(t-3), tasa_real_fondeo(t-6), spread_personales(t-12), absorcion_d12(t-12), tcr_ia(t-6), credito_real_ia(t-18) | AR(2)",-253.28647662224753,77,True,mix,costo_dividido
+"salario_real_ia(t-6), tasa_real_estado(t-6), prima_sobre_estado(t-3), absorcion_d12(t-12), tcr_ia(t-9), credito_real_ia(t-18) | AR(2)",-254.14473148138066,77,True,publico,costo_oportunidad
+"salario_real_ia(t-6), tasa_real_estado(t-6), prima_sobre_estado(t-6), absorcion_d12(t-12), tcr_ia(t-9), credito_real_ia(t-18) | AR(2)",-253.2455468446988,77,True,publico,costo_oportunidad
+"salario_real_ia(t-6), tasa_real_estado(t-6), prima_sobre_estado(t-3), absorcion_d12(t-12), tcr_ia(t-12), credito_real_ia(t-18) | AR(2)",-252.84932134999795,77,True,publico,costo_oportunidad
+"salario_real_ia(t-6), tasa_real_estado(t-6), prima_sobre_estado(t-3), absorcion_d12(t-12), tcr_ia(t-6), credito_real_ia(t-18) | AR(2)",-252.7790167551358,77,True,publico,costo_oportunidad
+"salario_real_ia(t-6), tasa_real_estado(t-6), prima_sobre_estado(t-3), absorcion_d12(t-12), tcr_ia(t-12), credito_real_ia(t-12) | AR(2)",-252.76571610607365,77,True,publico,costo_oportunidad
+"salario_real_ia(t-6), tasa_real_estado(t-6), prima_sobre_estado(t-3), absorcion_d12(t-12), tcr_ia(t-3), credito_real_ia(t-18) | AR(2)",-252.69610033256524,77,True,publico,costo_oportunidad
+"salario_real_ia(t-6), tasa_real_estado(t-9), prima_sobre_estado(t-3), absorcion_d12(t-12), tcr_ia(t-6), credito_real_ia(t-18) | AR(2)",-252.49223944557465,77,True,publico,costo_oportunidad
+"salario_real_ia(t-6), tasa_real_estado(t-9), prima_sobre_estado(t-3), absorcion_d12(t-12), tcr_ia(t-9), credito_real_ia(t-18) | AR(2)",-252.40032725202744,77,True,publico,costo_oportunidad
+"salario_real_ia(t-6), tasa_real_estado(t-9), prima_sobre_estado(t-3), absorcion_d12(t-12), tcr_ia(t-12), credito_real_ia(t-18) | AR(2)",-252.19782977369906,77,True,publico,costo_oportunidad
+"salario_real_ia(t-6), tasa_real_estado(t-6), prima_sobre_estado(t-6), absorcion_d12(t-12), tcr_ia(t-12), credito_real_ia(t-18) | AR(2)",-252.1665738649883,77,True,publico,costo_oportunidad
+"salario_real_ia(t-6), tasa_real_estado(t-6), prima_sobre_estado(t-3), absorcion_d12(t-12), tcr_ia(t-9), credito_real_ia(t-18) | AR(2)",-256.5779401910936,77,True,seleccionado,costo_oportunidad
+"salario_real_ia(t-6), tasa_real_estado(t-6), prima_sobre_estado(t-3), absorcion_d12(t-12), tcr_ia(t-12), credito_real_ia(t-15) | AR(2)",-255.74527516420014,77,True,seleccionado,costo_oportunidad
+"salario_real_ia(t-6), tasa_real_estado(t-6), prima_sobre_estado(t-6), absorcion_d12(t-12), tcr_ia(t-9), credito_real_ia(t-18) | AR(2)",-255.61627986001733,77,True,seleccionado,costo_oportunidad
+"salario_real_ia(t-6), tasa_real_estado(t-9), prima_sobre_estado(t-3), absorcion_d12(t-12), tcr_ia(t-9), credito_real_ia(t-18) | AR(2)",-254.59031781598557,77,True,seleccionado,costo_oportunidad
+"salario_real_ia(t-6), tasa_real_estado(t-9), prima_sobre_estado(t-3), absorcion_d12(t-12), tcr_ia(t-6), credito_real_ia(t-18) | AR(2)",-254.57495443184789,77,True,seleccionado,costo_oportunidad
+"salario_real_ia(t-6), tasa_real_estado(t-6), prima_sobre_estado(t-3), absorcion_d12(t-12), tcr_ia(t-12), credito_real_ia(t-18) | AR(2)",-254.45763104044224,77,True,seleccionado,costo_oportunidad
+"salario_real_ia(t-6), tasa_real_estado(t-12), prima_sobre_estado(t-3), absorcion_d12(t-12), tcr_ia(t-9), credito_real_ia(t-18) | AR(2)",-254.3624110432912,77,True,seleccionado,costo_oportunidad
+"salario_real_ia(t-6), tasa_real_estado(t-6), prima_sobre_estado(t-3), absorcion_d12(t-12), tcr_ia(t-6), credito_real_ia(t-18) | AR(2)",-254.32884405906705,77,True,seleccionado,costo_oportunidad
+"salario_real_ia(t-6), tasa_real_estado(t-12), prima_sobre_estado(t-3), absorcion_d12(t-12), tcr_ia(t-6), credito_real_ia(t-18) | AR(2)",-254.24652230798463,77,True,seleccionado,costo_oportunidad
+"salario_real_ia(t-6), tasa_real_estado(t-6), prima_sobre_estado(t-3), absorcion_d12(t-12), tcr_ia(t-12), credito_real_ia(t-12) | AR(2)",-254.18877746120202,77,True,seleccionado,costo_oportunidad
+"salario_real_ia(t-6), tasa_real_estado(t-6), prima_sobre_estado(t-3), absorcion_d12(t-12), tcr_ia(t-9), credito_real_ia(t-18) | AR(2)",-255.32116094583645,77,True,mix,costo_oportunidad
+"salario_real_ia(t-6), tasa_real_estado(t-6), prima_sobre_estado(t-6), absorcion_d12(t-12), tcr_ia(t-9), credito_real_ia(t-18) | AR(2)",-254.3611038774341,77,True,mix,costo_oportunidad
+"salario_real_ia(t-6), tasa_real_estado(t-6), prima_sobre_estado(t-3), absorcion_d12(t-12), tcr_ia(t-12), credito_real_ia(t-18) | AR(2)",-253.61399623043425,77,True,mix,costo_oportunidad
+"salario_real_ia(t-6), tasa_real_estado(t-6), prima_sobre_estado(t-3), absorcion_d12(t-12), tcr_ia(t-6), credito_real_ia(t-18) | AR(2)",-253.52880440745938,77,True,mix,costo_oportunidad
+"salario_real_ia(t-6), tasa_real_estado(t-9), prima_sobre_estado(t-3), absorcion_d12(t-12), tcr_ia(t-6), credito_real_ia(t-18) | AR(2)",-253.52725403453846,77,True,mix,costo_oportunidad
+"salario_real_ia(t-6), tasa_real_estado(t-9), prima_sobre_estado(t-3), absorcion_d12(t-12), tcr_ia(t-9), credito_real_ia(t-18) | AR(2)",-253.45124045217452,77,True,mix,costo_oportunidad
+"salario_real_ia(t-6), tasa_real_estado(t-6), prima_sobre_estado(t-3), absorcion_d12(t-12), tcr_ia(t-12), credito_real_ia(t-12) | AR(2)",-253.43116859871813,77,True,mix,costo_oportunidad
+"salario_real_ia(t-6), tasa_real_estado(t-12), prima_sobre_estado(t-3), absorcion_d12(t-12), tcr_ia(t-6), credito_real_ia(t-18) | AR(2)",-253.20783082125106,77,True,mix,costo_oportunidad
+"salario_real_ia(t-6), tasa_real_estado(t-12), prima_sobre_estado(t-3), absorcion_d12(t-12), tcr_ia(t-9), credito_real_ia(t-18) | AR(2)",-253.15975783637256,77,True,mix,costo_oportunidad
+"salario_real_ia(t-6), tasa_real_estado(t-6), prima_sobre_estado(t-3), absorcion_d12(t-12), tcr_ia(t-3), credito_real_ia(t-18) | AR(2)",-253.13119049277358,77,True,mix,costo_oportunidad

@@ -1,6 +1,6 @@
 {
   "tea_mercado_pct": 84.1516602188705,
-  "tea_estado_pct": 34.290258928320405,
+  "tea_estado_pct": 34.29025892832039,
   "lgd": 0.75,
   "costo_operativo_pp": 12.0,
   "cortes_pd_pct": {
@@ -9,9 +9,9 @@
   },
   "delta_logit": {
     "ttc": 0.0,
-    "hoy": 1.259,
-    "base": 1.518,
-    "adverso": 1.743
+    "hoy": 1.206,
+    "base": 1.444,
+    "adverso": 1.699
   },
   "pd_media_homecredit_pct": 7.94,
   "default_observado_homecredit_pct": 8.07,
@@ -37,49 +37,49 @@
       "escenario": "hoy",
       "regla": "solo_perdida_esperada",
       "corte_pd_pct": 52.88,
-      "pd_media_cartera_pct": 20.96,
-      "aprobacion_pct": 95.4,
-      "pd_media_aprobados_pct": 18.98
+      "pd_media_cartera_pct": 20.21,
+      "aprobacion_pct": 95.8,
+      "pd_media_aprobados_pct": 18.4
     },
     {
       "escenario": "hoy",
       "regla": "con_costo_de_oportunidad",
       "corte_pd_pct": 23.79,
-      "pd_media_cartera_pct": 20.96,
-      "aprobacion_pct": 66.6,
-      "pd_media_aprobados_pct": 12.13
+      "pd_media_cartera_pct": 20.21,
+      "aprobacion_pct": 68.4,
+      "pd_media_aprobados_pct": 11.9
     },
     {
       "escenario": "base",
       "regla": "solo_perdida_esperada",
       "corte_pd_pct": 52.88,
-      "pd_media_cartera_pct": 24.87,
-      "aprobacion_pct": 92.0,
-      "pd_media_aprobados_pct": 21.58
+      "pd_media_cartera_pct": 23.72,
+      "aprobacion_pct": 93.2,
+      "pd_media_aprobados_pct": 20.88
     },
     {
       "escenario": "base",
       "regla": "con_costo_de_oportunidad",
       "corte_pd_pct": 23.79,
-      "pd_media_cartera_pct": 24.87,
-      "aprobacion_pct": 57.2,
-      "pd_media_aprobados_pct": 13.22
+      "pd_media_cartera_pct": 23.72,
+      "aprobacion_pct": 60.0,
+      "pd_media_aprobados_pct": 12.92
     },
     {
       "escenario": "adverso",
       "regla": "solo_perdida_esperada",
       "corte_pd_pct": 52.88,
-      "pd_media_cartera_pct": 28.61,
-      "aprobacion_pct": 88.4,
-      "pd_media_aprobados_pct": 23.98
+      "pd_media_cartera_pct": 27.86,
+      "aprobacion_pct": 89.2,
+      "pd_media_aprobados_pct": 23.52
     },
     {
       "escenario": "adverso",
       "regla": "con_costo_de_oportunidad",
       "corte_pd_pct": 23.79,
-      "pd_media_cartera_pct": 28.61,
-      "aprobacion_pct": 48.4,
-      "pd_media_aprobados_pct": 14.12
+      "pd_media_cartera_pct": 27.86,
+      "aprobacion_pct": 50.0,
+      "pd_media_aprobados_pct": 13.92
     }
   ]
 }

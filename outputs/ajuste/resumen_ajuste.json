@@ -23,11 +23,11 @@
     "inicio": 2.7,
     "maximo": 12.94,
     "fecha_maximo": "2026-07-01",
-    "ultimo": 12.81
+    "ultimo": 12.2
   },
   "mora_empresas": {
     "inicio": 2.65,
-    "ultimo": 3.8
+    "ultimo": 3.82
   },
   "castigos_ultimos_meses_real_millones": 2217996.0,
   "pbi_extrapolado_desde": "2026-01-01"

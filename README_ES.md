@@ -8,40 +8,40 @@
 
 ## En 30 segundos
 
-- **Pregunta.** Por qué la mora de las familias en Argentina se multiplicó por 4,7 desde nov-23 y hacia dónde va.
-- **Respuesta.** Lo caro del crédito. La tasa real explica +8,3 pp de la suba de 2,5% a 12,8%, y entre el 30–31% y el 39–41% de la suba de la tasa viene de lo que el Estado les paga a los bancos. Escenario base a ago-27: 16,1%.
+- **Pregunta.** Por qué la mora de las familias en Argentina se multiplicó por 4,5 desde nov-23 y hacia dónde va.
+- **Respuesta.** Lo caro del crédito. La tasa real explica +8,2 pp de la suba de 2,5% a 12,2%, y entre el 29–30% y el 38–40% de la suba de la tasa viene de lo que el Estado les paga a los bancos. Escenario base a sep-27: 15,1%.
 - **Qué muestra.** Un pipeline de punta a punta sólo con datos públicos, econometría de series de tiempo validada fuera de muestra, ML causal en un panel de 66 bancos, un índice de alertas tempranas y una capa de decisión para quien presta (cortes de aprobación, tasa mínima). Los datos se actualizan todas las semanas; el sitio, el informe y este README se regeneran desde `outputs/` con GitHub Actions, y los tests corren en CI.
 - **Stack.** Python (pandas, statsmodels, scikit-learn, LightGBM, EconML, SHAP), Plotly, pytest, GitHub Actions, GitHub Pages.
 
 ¿Qué explica la suba de la mora de las familias en Argentina entre 2024 y 2026, y qué puede pasar en los próximos 12 meses? El proyecto responde sólo con datos públicos (BCRA, INDEC, IPCBA, A3 Mercados), econometría de series de tiempo y de panel, ML causal y validación fuera de muestra. Todos los números de este archivo los genera `python -m mora.informe` desde `outputs/`; el pipeline se actualiza todas las semanas con GitHub Actions.
 
-## Resultados (datos a ago-26)
+## Resultados (datos a sep-26)
 
-- **La mora se multiplicó por 4,7.** La mora de familias (situación 3 a 5, BCRA) pasó de 2,7% en nov-23 a 12,8% en ago-26, el máximo desde que empieza la serie en 2010 (pico de 12,9% en jul-26). Préstamos personales: 17,0%; tarjetas: 12,2%.
-- **Es deuda impaga, no una cartera que se achica.** De la suba de 12 meses, +6,2 pp son del numerador (crecimiento real de la deuda irregular) y -0,03 pp del denominador.
-- **Alertas tempranas.** Un índice por el método de señales (Kaminsky-Reinhart) con atrasos tempranos (31-90 días), carga de la cuota, tasa real, crecimiento del crédito, actividad y recaudación marca **vigilancia** en oct-26. Entrenado sólo con datos hasta 2023, estuvo en vigilancia o más en el 76% de los meses previos a la suba de 2025, pero se apagó entre ago-24 y nov-24, justo antes. La recaudación llega rápido pero casi no anticipa la mora.
+- **La mora se multiplicó por 4,5.** La mora de familias (situación 3 a 5, BCRA) pasó de 2,7% en nov-23 a 12,2% en sep-26, el máximo desde que empieza la serie en 2010 (pico de 12,9% en jul-26). Préstamos personales: 16,6%; tarjetas: 11,2%.
+- **Es deuda impaga, no una cartera que se achica.** De la suba de 12 meses, +4,9 pp son del numerador (crecimiento real de la deuda irregular) y 0,03 pp del denominador.
+- **Alertas tempranas.** Un índice por el método de señales (Kaminsky-Reinhart) con atrasos tempranos (31-90 días), carga de la cuota, tasa real, crecimiento del crédito, actividad y recaudación marca **vigilancia** en oct-26. Entrenado sólo con datos hasta 2023, estuvo en vigilancia o más en el 78% de los meses previos a la suba de 2025, pero se apagó entre ago-24 y nov-24, justo antes. La recaudación llega rápido pero casi no anticipa la mora.
 - **Más allá de los bancos.** Los proveedores no financieros de crédito (fintech, billeteras, emisoras de tarjetas no bancarias) tienen el 18% del crédito a las familias, con una cartera irregular de 26,9% en feb-26 (informes semestrales del BCRA); sumando los dos sectores, la mora de las familias era 14,0% y no el 11,2% de los bancos. Del lado del fondeo, los fondos comunes tenían deuda nacional por 2,0% del PBI en jun-26 (máximo de 2,8% en dic-23, CAFCI), lo que lleva la exposición al Estado de 9,8% (bancos) a 11,7% del PBI. Los money market, donde las billeteras colocan los saldos de sus usuarios, tienen sólo 1,4% en títulos públicos: esa plata llega al Estado vía los bancos y no se suma dos veces.
-- **Cadena en dos etapas: la esterilización sube la tasa y la tasa sube la mora.** La esterilización y la tasa no compiten como canales, así que se ponderan en secuencia. *Etapa 1:* la tasa real del CFT de préstamos personales subió 35–36 pp (de 25–26% a 61–62% en los meses que mueven la ventana); lo que el Estado les paga a los bancos por títulos y pases en pesos (cuentas de resultados reexpresadas por inflación) explica entre el 30–31% y el 39–41% de esa suba: cada punto que sube, la tasa de los préstamos sube 0,75 puntos (tasas nominales, p < 0,001). En 2025 promedió 46,4%, por encima de la BADLAR (41,7%), y le ganó a la BADLAR en el 85% de los meses desde nov-23. *Etapa 2:* en la descomposición histórica contrafáctica de la suba de oct-24 (2,5%) a ago-26 (12,8%), la tasa real es el canal dominante, +8,3 pp (p = 0,007–0,026): entre +2,6–2,8 y +3,5–3,7 pp por lo que paga el Estado (con el traspaso estimado y en la cuenta contable), el resto por la prima del banco y +1,5 pp por el IVA. Con un coeficiente propio para lo que paga el Estado, su aporte es +5,0–5,6 pp (p = 0,021–0,023).
-- **El poder de compra pesa más con mediciones de precios realistas.** El salario registrado real está 7,0% abajo de nov-23 con el IPC oficial, 8,6% con el mix y 10,1% con la canasta actualizada. Su aporte pasa de +0,7 pp (p = 0,148) a +2,1 pp (p = 0,009).
-- **El freno reciente es, en buena parte, castigos.** En jul-26 y ago-26 la deuda irregular de familias creció 23 / -88 mil millones de pesos constantes, mientras se castigaban unos 192 / 354 mil millones; sin castigos habría crecido 215 / 266 mil millones. Para el sector privado total, la mora de ago-26 sería 9,7% en lugar de 7,8%.
-- **Efecto cosecha a nivel banco.** En 66 entidades con efectos fijos de entidad y mes, 10 pp más de crecimiento real del crédito al consumo 12-24 meses antes suman 0,36 pp a la variación interanual de la mora (p < 0,001); Double ML: 0,15 pp (p = 0,067); Causal Forest (ATE): 0,19 pp (IC 95%: 0,01 a 0,38).
+- **Cadena en dos etapas: la esterilización sube la tasa y la tasa sube la mora.** La esterilización y la tasa no compiten como canales, así que se ponderan en secuencia. *Etapa 1:* la tasa real del CFT de préstamos personales subió 35–36 pp (de 25–26% a 60–62% en los meses que mueven la ventana); lo que el Estado les paga a los bancos por títulos y pases en pesos (cuentas de resultados reexpresadas por inflación) explica entre el 29–30% y el 38–40% de esa suba: cada punto que sube, la tasa de los préstamos sube 0,75 puntos (tasas nominales, p < 0,001). En 2025 promedió 46,4%, por encima de la BADLAR (41,7%), y le ganó a la BADLAR en el 85% de los meses desde nov-23. *Etapa 2:* en la descomposición histórica contrafáctica de la suba de oct-24 (2,5%) a sep-26 (12,2%), la tasa real es el canal dominante, +8,2 pp (p = 0,007–0,026): entre +2,5–2,6 y +3,3–3,5 pp por lo que paga el Estado (con el traspaso estimado y en la cuenta contable), el resto por la prima del banco y +1,5 pp por el IVA. Con un coeficiente propio para lo que paga el Estado, su aporte es +4,8–5,5 pp (p = 0,024–0,026).
+- **El poder de compra pesa más con mediciones de precios realistas.** El salario registrado real está 7,0% abajo de nov-23 con el IPC oficial, 8,6% con el mix y 10,1% con la canasta actualizada. Su aporte pasa de +0,8 pp (p = 0,147) a +2,1 pp (p = 0,009).
+- **El freno reciente es, en buena parte, castigos.** En jul-26 y ago-26 la deuda irregular de familias creció 21 / -87 mil millones de pesos constantes, mientras se castigaban unos 192 / 354 mil millones; sin castigos habría crecido 213 / 266 mil millones. Para el sector privado total, la mora de ago-26 sería 9,7% en lugar de 7,7%.
+- **Efecto cosecha a nivel banco.** En 66 entidades con efectos fijos de entidad y mes, 10 pp más de crecimiento real del crédito al consumo 12-24 meses antes suman 0,36 pp a la variación interanual de la mora (p < 0,001); Double ML: 0,17 pp (p = 0,042); Causal Forest (ATE): 0,19 pp (IC 95%: 0,01 a 0,38).
 
-### Escenarios a ago-27 (mora de familias, hoy 12,8%)
+### Escenarios a sep-27 (mora de familias, hoy 12,2%)
 
 | Medición | Muestra | Base | Banda 90% | Adverso | Favorable | Ponderado NIIF 9 |
 |---|---|---|---|---|---|---|
-| Pública (INDEC) | 2010+ | 16,1% | 10,4–22,3% | 19,4% | 13,8% | 16,6% |
-| Mix | 2010+ | 15,9% | 10,1–22,3% | 18,9% | 13,8% | 16,4% |
-| Seleccionada (canasta actualizada) | 2017+ | 14,0% | 7,4–20,6% | 16,0% | 12,5% | 14,3% |
+| Pública (INDEC) | 2010+ | 15,1% | 9,3–21,2% | 18,7% | 12,6% | 15,6% |
+| Mix | 2010+ | 14,7% | 8,9–20,9% | 18,0% | 12,4% | 15,2% |
+| Seleccionada (canasta actualizada) | 2010+ | 14,3% | 8,5–20,6% | 17,2% | 12,2% | 14,8% |
 
-El modelo satélite le gana al AR(1) y al paseo aleatorio fuera de muestra (RMSE a 12 meses: 2,25 pp contra 2,92 y 3,12). Pesos NIIF 9: 60% base, 25% adverso, 15% favorable. **En el base la mora sigue subiendo**, porque la tasa real queda cerca de máximos históricos; sólo baja si baja la tasa real.
+El modelo satélite le gana al AR(1) y al paseo aleatorio fuera de muestra (RMSE a 12 meses: 2,24 pp contra 2,92 y 3,15). Pesos NIIF 9: 60% base, 25% adverso, 15% favorable. **En el base la mora sigue subiendo**, porque la tasa real queda cerca de máximos históricos; sólo baja si baja la tasa real.
 
 ## Qué haría un banco con esto
 
-- **Endurecer la aprobación, y cuánto.** Un modelo de scoring calibrado en un año normal subestima hoy el riesgo de los préstamos personales unas 4 veces. Para correr el mismo riesgo, quien aprueba hasta una probabilidad de default (PD) de 10% debería aprobar sólo hasta 2,4%.
-- **Fijar la tasa contra el Estado, no contra la tasa de plazo fijo.** A la tasa de mercado, prestarle a una familia en lugar de al Estado (34,3% anual) deja un margen de +5,6 puntos en el escenario base y -2,6 en el adverso; el negocio empata con una PD de 23,8%.
-- **Aplicado a un modelo de scoring real.** Sobre las predicciones de un [modelo de PD validado](https://github.com/alvarez1lucas/homecredit-pd-validation), contando el costo de oportunidad de no prestarle al Estado, la aprobación pasa de 95% en un año normal a 57% en el escenario base.
-- **Previsionar y monitorear.** La mora ponderada NIIF 9 a ago-27 es 16,6% (hoy 12,8%); el índice de alertas tempranas marca **vigilancia** y se recalcula todas las semanas.
+- **Endurecer la aprobación, y cuánto.** Un modelo de scoring calibrado en un año normal subestima hoy el riesgo de los préstamos personales unas 4 veces. Para correr el mismo riesgo, quien aprueba hasta una probabilidad de default (PD) de 10% debería aprobar sólo hasta 2,6%.
+- **Fijar la tasa contra el Estado, no contra la tasa de plazo fijo.** A la tasa de mercado, prestarle a una familia en lugar de al Estado (34,3% anual) deja un margen de +7,3 puntos en el escenario base y -1,5 en el adverso; el negocio empata con una PD de 23,8%.
+- **Aplicado a un modelo de scoring real.** Sobre las predicciones de un [modelo de PD validado](https://github.com/alvarez1lucas/homecredit-pd-validation), contando el costo de oportunidad de no prestarle al Estado, la aprobación pasa de 95% en un año normal a 60% en el escenario base.
+- **Previsionar y monitorear.** La mora ponderada NIIF 9 a sep-27 es 15,6% (hoy 12,2%); el índice de alertas tempranas marca **vigilancia** y se recalcula todas las semanas.
 
 ## Enfoque
 
@@ -74,7 +74,7 @@ El modelo satélite le gana al AR(1) y al paseo aleatorio fuera de muestra (RMSE
 - Los castigos de familias y el PBI de los últimos trimestres son estimaciones (están marcadas en los datos).
 - La medición seleccionada es una propuesta propia: cambia los ponderadores del índice (ENGHo 2017/18), no la medición de precios del INDEC.
 - No hay series públicas de cheques rechazados recientes, embargos de ARCA ni stock de refinanciaciones.
-- El modelo de canales explica pero no pronostica: su RMSE a 12 meses (3,80 pp) es peor que el de un AR(1) (3,43).
+- El modelo de canales explica pero no pronostica: su RMSE a 12 meses (3,85 pp) es peor que el de un AR(1) (3,40).
 - Con la canasta actualizada, ninguna especificación de la muestra larga respeta los signos esperados (su inflación 2010-2016 vuelve muy negativas las tasas reales), así que ese escenario usa la muestra 2017+. El modelo largo depende de cómo se mida la inflación del apagón estadístico.
 
 ## Reproducir

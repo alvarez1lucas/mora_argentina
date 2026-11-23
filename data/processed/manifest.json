@@ -1,25 +1,25 @@
 {
-  "corrida_utc": "2026-11-16T21:42:25+00:00",
+  "corrida_utc": "2026-11-23T23:28:09+00:00",
   "archivos": {
     "a3_dolar_futuro.csv": {
-      "filas": 19412,
+      "filas": 19477,
       "desde": "2020-01-02",
-      "hasta": "2026-11-13"
+      "hasta": "2026-11-20"
     },
     "anexo_balance_por_grupo.csv": {
-      "filas": 38775,
+      "filas": 39010,
       "desde": "2012-12-01",
-      "hasta": "2026-08-01"
+      "hasta": "2026-09-01"
     },
     "anexo_calidad_por_grupo.csv": {
-      "filas": 9984,
+      "filas": 10032,
       "desde": "2002-12-01",
-      "hasta": "2026-08-01"
+      "hasta": "2026-09-01"
     },
     "anexo_calidad_por_linea.csv": {
-      "filas": 15200,
+      "filas": 15276,
       "desde": "2010-01-01",
-      "hasta": "2026-08-01"
+      "hasta": "2026-09-01"
     },
     "bcra_mensual.csv": {
       "filas": 1005,
@@ -47,9 +47,9 @@
       "hasta": "2026-08-01"
     },
     "familias_por_linea.csv": {
-      "filas": 200,
+      "filas": 201,
       "desde": "2010-01-01",
-      "hasta": "2026-08-01"
+      "hasta": "2026-09-01"
     },
     "ipc_divisiones.csv": {
       "filas": 119,
