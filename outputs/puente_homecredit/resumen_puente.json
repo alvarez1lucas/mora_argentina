@@ -1,11 +1,11 @@
 {
-  "tea_mercado_pct": 84.1516602188705,
+  "tea_mercado_pct": 84.7339094927775,
   "tea_estado_pct": 34.29025892832039,
   "lgd": 0.75,
   "costo_operativo_pp": 12.0,
   "cortes_pd_pct": {
-    "solo_perdida_esperada": 52.88,
-    "con_costo_de_oportunidad": 23.79
+    "solo_perdida_esperada": 53.05,
+    "con_costo_de_oportunidad": 24.07
   },
   "delta_logit": {
     "ttc": 0.0,
@@ -20,7 +20,7 @@
     {
       "escenario": "ttc",
       "regla": "solo_perdida_esperada",
-      "corte_pd_pct": 52.88,
+      "corte_pd_pct": 53.05,
       "pd_media_cartera_pct": 7.94,
       "aprobacion_pct": 100.0,
       "pd_media_aprobados_pct": 7.94
@@ -28,7 +28,7 @@
     {
       "escenario": "ttc",
       "regla": "con_costo_de_oportunidad",
-      "corte_pd_pct": 23.79,
+      "corte_pd_pct": 24.07,
       "pd_media_cartera_pct": 7.94,
       "aprobacion_pct": 95.2,
       "pd_media_aprobados_pct": 6.73
@@ -36,7 +36,7 @@
     {
       "escenario": "hoy",
       "regla": "solo_perdida_esperada",
-      "corte_pd_pct": 52.88,
+      "corte_pd_pct": 53.05,
       "pd_media_cartera_pct": 20.21,
       "aprobacion_pct": 95.8,
       "pd_media_aprobados_pct": 18.4
@@ -44,15 +44,15 @@
     {
       "escenario": "hoy",
       "regla": "con_costo_de_oportunidad",
-      "corte_pd_pct": 23.79,
+      "corte_pd_pct": 24.07,
       "pd_media_cartera_pct": 20.21,
-      "aprobacion_pct": 68.4,
-      "pd_media_aprobados_pct": 11.9
+      "aprobacion_pct": 68.8,
+      "pd_media_aprobados_pct": 11.97
     },
     {
       "escenario": "base",
       "regla": "solo_perdida_esperada",
-      "corte_pd_pct": 52.88,
+      "corte_pd_pct": 53.05,
       "pd_media_cartera_pct": 23.72,
       "aprobacion_pct": 93.2,
       "pd_media_aprobados_pct": 20.88
@@ -60,15 +60,15 @@
     {
       "escenario": "base",
       "regla": "con_costo_de_oportunidad",
-      "corte_pd_pct": 23.79,
+      "corte_pd_pct": 24.07,
       "pd_media_cartera_pct": 23.72,
-      "aprobacion_pct": 60.0,
-      "pd_media_aprobados_pct": 12.92
+      "aprobacion_pct": 60.6,
+      "pd_media_aprobados_pct": 13.03
     },
     {
       "escenario": "adverso",
       "regla": "solo_perdida_esperada",
-      "corte_pd_pct": 52.88,
+      "corte_pd_pct": 53.05,
       "pd_media_cartera_pct": 27.86,
       "aprobacion_pct": 89.2,
       "pd_media_aprobados_pct": 23.52
@@ -76,10 +76,10 @@
     {
       "escenario": "adverso",
       "regla": "con_costo_de_oportunidad",
-      "corte_pd_pct": 23.79,
+      "corte_pd_pct": 24.07,
       "pd_media_cartera_pct": 27.86,
-      "aprobacion_pct": 50.0,
-      "pd_media_aprobados_pct": 13.92
+      "aprobacion_pct": 50.6,
+      "pd_media_aprobados_pct": 14.04
     }
   ]
 }

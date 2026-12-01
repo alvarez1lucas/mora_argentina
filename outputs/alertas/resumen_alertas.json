@@ -60,7 +60,7 @@
       {
         "indicador": "credito_real_ia",
         "descripcion": "Crecimiento real del crédito al consumo, interanual (%)",
-        "valor": -8.843841475252212,
+        "valor": -8.840910033752536,
         "fecha": "2026-09-01",
         "umbral": 50.15553618416743,
         "direccion": "alto",
